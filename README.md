@@ -6,7 +6,7 @@
 </head>
 <body>
     <div id="image-holder">
-    <img src="./APsiglogo.png" height="100%" width="100%"
+    <img src="./APsiglogo.png" height="25%" width="25%"
     alt="Anna Poe signature">
 </div>
    <div id="intro"> <h1>Welcome to my little corner of the <br> World Wide Web</h1>
