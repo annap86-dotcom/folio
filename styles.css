@@ -53,10 +53,11 @@ h2 {
 }
 
 #buttons {
+    display: flex;
+    justify-content: space-evenly;
     font-size: xx-large;
     padding: 2%;
-    max-width: 30%; 
-    text-align: center;
+    max-width: 30%;
     font-weight: bold;
     color: #AAAAAA; 
     text-shadow:
