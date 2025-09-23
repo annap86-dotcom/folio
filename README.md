@@ -1,0 +1,33 @@
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Folio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="image-holder">
+    <img src="https://i.postimg.cc/nVT36cCw/temp-Imager5k1yn.avif" height="100%" width="100%"
+    alt="Mr. Bob Ross painting a serene landscape with a tree and mountains in the background">
+</div>
+   <div id="intro"><h1>Welcome to my little corner of the <br> World Wide Web</h1>
+    <p>the beginning of my journey into the wild world of web development
+     </p>
+    </div>
+    <div id="buttons"> ≪ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ≫ </div>
+    <div id="aboutme">
+        <h2>About Me</h2>
+        <p>My name is Anna, I'm a new-ish web developer with a passion for creating engaging and user-friendly websites. 
+            I'm excited to share my journey and projects with you through this portfolio.
+        </p>
+        <p>
+            My passion for web development began in my teens (early 2000s), Blogging was just becoming a thing and I taught myself 
+            basic HTML and CSS as well as basic graphic design skills to level up my blog through dynamic layouts and custom graphics. 
+            Unfortunately, life got in the way and I had to put my pursuit of web development on hold for a while.
+            Now, I'm back and more determined than ever to pursue my passion as a career. 
+        </p>
+
+    </div>
+   
+</body>
+</html>
