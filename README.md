@@ -6,8 +6,8 @@
 </head>
 <body>
     <div id="image-holder">
-    <img src="https://i.postimg.cc/nVT36cCw/temp-Imager5k1yn.avif" height="100%" width="100%"
-    alt="Mr. Bob Ross painting a serene landscape with a tree and mountains in the background">
+    <img src="./APsiglogo.png" height="100%" width="100%"
+    alt="Anna Poe signature">
 </div>
    <div id="intro"> <h1>Welcome to my little corner of the <br> World Wide Web</h1>
     <p>the beginning of my journey into the wild world of web development
