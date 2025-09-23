@@ -2,7 +2,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Folio</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -10,7 +9,7 @@
     <img src="https://i.postimg.cc/nVT36cCw/temp-Imager5k1yn.avif" height="100%" width="100%"
     alt="Mr. Bob Ross painting a serene landscape with a tree and mountains in the background">
 </div>
-   <div id="intro"><h1>Welcome to my little corner of the <br> World Wide Web</h1>
+   <div id="intro"> <h1>Welcome to my little corner of the <br> World Wide Web</h1>
     <p>the beginning of my journey into the wild world of web development
      </p>
     </div>
@@ -26,8 +25,7 @@
             Unfortunately, life got in the way and I had to put my pursuit of web development on hold for a while.
             Now, I'm back and more determined than ever to pursue my passion as a career. 
         </p>
-
-    </div>
+ </div>
    
 </body>
 </html>
